@@ -7,8 +7,8 @@ type Params = { params: Promise<{ id: string }> }
 // GETリクエスト（非同期通信）
 export async function GET(_request: Request, { params }: Params) {
     const { id } = await params
-    // 指定されたIDのショップを取得
-    const shop = MOCK_SHOPS.find((s) => s.id === id)
+    // slug または従来の ID からショップを取得
+    const shop = MOCK_SHOPS.find((s) => s.slug === id || s.id === id)
 
     // ショップが存在しない場合は404エラーを返す
     if (!shop) {

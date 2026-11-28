@@ -5,21 +5,19 @@ import ShopMenuList from "@/components/ShopMenuList";
 import ShopStaffList from "@/components/ShopStaffList";
 
 type Props = {
-    params: Promise<{ id: string }>
+    params: Promise<{ slug: string }>
 }
 
 export default async function ShopDetailPage({ params }: Props) {
-    const { id } = await params
-    const shop = await getShop(id)
+    const { slug } = await params
+    const shop = await getShop(slug)
 
     if (!shop) notFound()
 
-    // const menus = await getMenus(id)
-    // const staffs = await getStaffs(id)
     // 並列でメニューとスタッフ情報を取得するように変更
     const [menus, staffs] = await Promise.all([
-        getMenus(id),
-        getStaffs(id),
+        getMenus(shop.id),
+        getStaffs(shop.id),
     ])
 
     return (

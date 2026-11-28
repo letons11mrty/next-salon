@@ -24,17 +24,17 @@ function getCandidateDates(): string[] {
 }
 
 type BookingPageProps = {
-    params: Promise<{ id: string }>;
+    params: Promise<{ slug: string }>;
 };
 
 export default async function BookingPage({ params }: BookingPageProps) {
-    // URL パラメータから店舗 ID を取得
-    const { id } = await params;
+    // URL パラメータから店舗の slug を取得
+    const { slug } = await params;
     // APIから店舗情報を取得
-    const shop = await getShop(id)
+    const shop = await getShop(slug)
     if (!shop) notFound()
     // APIからメニューとスタッフ情報を取得
-    const [menus, staffs] = await Promise.all([getMenus(id), getStaffs(id)])
+    const [menus, staffs] = await Promise.all([getMenus(shop.id), getStaffs(shop.id)])
 
     return (
         <div>

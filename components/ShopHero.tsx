@@ -62,7 +62,7 @@ export default function ShopHero({ shop }: ShopHeroProps) {
               </p>
             </div>
             <Link
-              href={`/shop/${shop.id}/book`}
+              href={`/shop/${shop.slug}/book`}
               className="inline-flex w-full items-center justify-center rounded-full bg-rose-600 px-5 py-4 text-sm font-medium text-white transition hover:bg-rose-500"
             >
               この店舗で予約する

@@ -50,7 +50,7 @@ export default function ShopCard({ shop }: ShopCardProps) {
             </p>
           </div>
           <Link
-            href={`/shop/${shop.id}`}
+            href={`/shop/${shop.slug}`}
             className="inline-flex items-center justify-center rounded-full bg-slate-950 px-5 py-3 text-sm font-medium text-white transition hover:bg-rose-600"
           >
             詳細を見る

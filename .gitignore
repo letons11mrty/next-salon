@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+/next-salon-2026-submission.zip
 
 # debug
 npm-debug.log*

@@ -5,6 +5,7 @@ import type { Staff } from "@/types/staff"
 export const MOCK_SHOPS: Shop[] = [
     {
         id: "1",
+        slug: "atelier-toi",
         name: "atelier toi",
         area: "渋谷",
         rating: 4.8,
@@ -20,6 +21,7 @@ export const MOCK_SHOPS: Shop[] = [
     },
     {
         id: "2",
+        slug: "nook-by-linen",
         name: "nook by linen",
         area: "代官山",
         rating: 4.7,
@@ -35,6 +37,7 @@ export const MOCK_SHOPS: Shop[] = [
     },
     {
         id: "3",
+        slug: "morrow-skin-hair",
         name: "morrow skin hair",
         area: "表参道",
         rating: 4.9,

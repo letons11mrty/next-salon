@@ -1,5 +1,6 @@
 export type Shop = {
   id: string
+  slug: string
   name: string
   area: string
   rating: number
